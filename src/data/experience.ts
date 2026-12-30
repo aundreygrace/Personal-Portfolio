@@ -1,6 +1,26 @@
 import type { Certification, EducationEntry, ExperienceEntry } from "@/types/portfolio";
 
 export const experience: readonly ExperienceEntry[] = [
+    {
+    id: "rez-wan-jaya",
+    company: "UD. Rez Wan Jaya",
+    role: "AI-Assisted Web Developer Intern",
+    location: "Banjarmasinn, Indonesia (Remote)",
+    startDate: "September 2026",
+    endDate: "November 2026",
+    stack: ["HTML", "CSS", "Javascript", "Google App Script", "Google Stitch"],
+    responsibilities: [
+      "Develop a responsive Javanese-themed digital wedding invitation website as a solo project, completing all 26 planned tasks across an 8-week iterative roadmap and deploying it to production on GitHub Pages with HTTPS.",
+      "Architected a config-driven template engine (hydrateConfig() with 180+ data-config-* bindings and a single WEDDING_CONFIG source covering 16 data domains), allowing non-technical staff to update couple, event, gallery, and payment data without editing HTML or JavaScript.",
+      "Refactored 166 hardcoded color and transition values into centralized CSS design tokens, leaving zero hardcoded values and 447 var() references, so the entire site can be re-themed from one file.",
+      "Built a mobile-first layout with 4 breakpoints (640/768/1024/1280px) and 54 fluid clamp() typography rules, with zero horizontal overflow on 320–430px screens.",
+      "Implemented a serverless guestbook with Google Apps Script and Google Sheets (POST/GET JSON), using AbortController to prevent race conditions and escapeHtml() sanitization against XSS, plus a collapsible digital envelope with a Clipboard API fallback.",
+      "Ran 8 UAT scenarios on iOS Safari, Android Chrome, and desktop Chrome/Firefox/Edge (8/8 PASS, 0 critical bugs). Production Lighthouse scores: SEO 100, Accessibility 95, with 0 console errors and a Cumulative Layout Shift of 0.064.",
+      "Resolved 5 bugs and audited 2 further vulnerability patterns, including adding the missing -webkit-backdrop-filter to 7 CSS rule pairs for Safari and shrinking the mobile navbar from about 459px to 297px to remove horizontal scrolling.",
+      "Earned Grade A in all 6 competency modules, with a final score of 96.5/100 (Distinction) from the lead mentor.",
+    ],
+  },
+  
   {
     id: "hexa-integra-mandiri",
     company: "CV. Hexa Integra Mandiri",
