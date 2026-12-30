@@ -5,7 +5,7 @@ export const experience: readonly ExperienceEntry[] = [
     id: "rez-wan-jaya",
     company: "UD. Rez Wan Jaya",
     role: "AI-Assisted Web Developer Intern",
-    location: "Banjarmasinn, Indonesia (Remote)",
+    location: "Banjarmasin, Indonesia (Remote)",
     startDate: "September 2026",
     endDate: "November 2026",
     stack: ["HTML", "CSS", "Javascript", "Google App Script", "Google Stitch"],
@@ -20,7 +20,7 @@ export const experience: readonly ExperienceEntry[] = [
       "Earned Grade A in all 6 competency modules, with a final score of 96.5/100 (Distinction) from the lead mentor.",
     ],
   },
-  
+
   {
     id: "hexa-integra-mandiri",
     company: "CV. Hexa Integra Mandiri",

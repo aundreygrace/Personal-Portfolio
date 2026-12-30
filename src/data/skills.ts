@@ -43,6 +43,6 @@ export const skillGroups: readonly SkillGroup[] = [
     title: "Tools & Platforms",
     tier: "tooling",
     tag: "DEVOPS & TOOLING",
-    items: ["Git", "GitHub", "Docker", "Postman", "WordPress"],
+    items: ["Git", "GitHub", "Docker", "Postman", "WordPress", "Google App Script"],
   },
 ];
